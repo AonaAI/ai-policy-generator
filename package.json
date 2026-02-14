@@ -1,6 +1,6 @@
 {
-  "name": "ai-policy-temp",
-  "version": "0.1.0",
+  "name": "ai-policy-generator",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
